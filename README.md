@@ -6,9 +6,6 @@ This repository indexes my programming projects and coursework completed during 
 The projects cover concepts and skills developed throughout that period. The main ones are programming fundamentals, data structures, algorithms, and an introduction to software development. 
 
 Courses: 
--------------------------------------------------------------------------------------------
-CS 225 - Object-Oriented Programming - (Winter 2024)
-Course Description: A community college-level course based on introducing the concepts of object-oriented programming in the context of the C++ language. (Find official course description online) 
 
 -------------------------------------------------------------------------------------------
 CS 232 - Programming Concepts and Methodology (Data Structures and Algorithms) - (Fall 2024)
